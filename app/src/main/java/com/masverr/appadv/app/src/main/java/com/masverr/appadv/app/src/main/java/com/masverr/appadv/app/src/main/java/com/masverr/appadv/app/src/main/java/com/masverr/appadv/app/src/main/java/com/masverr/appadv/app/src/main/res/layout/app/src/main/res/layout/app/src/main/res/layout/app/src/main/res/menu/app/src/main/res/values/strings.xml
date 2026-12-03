@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">App Adv Mas Verr</string>
+    <string name="tab_home">Utama</string>
+    <string name="tab_sets">Set</string>
+    <string name="tab_about">Tentang</string>
+    <string name="owner">Mas Verr</string>
+    <string name="start">Mulai</string>
+    <string name="stop">Stop</string>
+    <string name="interval">Interval</string>
+    <string name="select_apps">Pilih Aplikasi</string>
+    <string name="save_set">Simpan Set</string>
+    <string name="permission_required">Izin Diperlukan</string>
+    <string name="channel_name">App Adv Mas Verr</string>
+    <string name="channel_desc">Kontrol rotasi aplikasi</string>
+</resources>
