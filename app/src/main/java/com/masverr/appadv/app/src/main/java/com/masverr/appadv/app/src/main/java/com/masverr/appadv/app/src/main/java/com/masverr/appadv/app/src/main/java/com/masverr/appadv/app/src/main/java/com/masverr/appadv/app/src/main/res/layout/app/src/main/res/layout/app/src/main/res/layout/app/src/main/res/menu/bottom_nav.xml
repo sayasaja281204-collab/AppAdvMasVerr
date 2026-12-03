@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_nav_home" android:title="Utama" />
+    <item android:id="@+id/nav_sets" android:icon="@drawable/ic_nav_sets" android:title="Set" />
+    <item android:id="@+id/nav_about" android:icon="@drawable/ic_nav_about" android:title="Tentang" />
+</menu>
