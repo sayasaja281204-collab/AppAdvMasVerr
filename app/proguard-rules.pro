@@ -1,0 +1,4 @@
+-keep class com.masverr.appadv.** { *; }
+-keep class com.google.gson.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
