@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="surface">#161628</color>
+    <color name="surface2">#1E1E35</color>
+    <color name="accent">#A855F7</color>
+    <color name="accent_dark">#1A0A2E</color>
+    <color name="accent_secondary">#EC4899</color>
+    <color name="text_primary">#F0F0FF</color>
+    <color name="text_secondary">#9090AA</color>
+    <color name="stop_color">#E05050</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
